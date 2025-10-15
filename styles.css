@@ -1,0 +1,47 @@
+* { /* Reset de margens e padding */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    padding-left: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+
+body {
+    background-color: #f4f4f4;
+    height: 1200px;
+/*  padding-top: 50px; /* Espaço para a barra fixa */
+}
+
+.menubar { /* Barra de navegação */
+    display: flex;
+    background-color: #333;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding-left: 0;
+}
+
+.menubar ul { /* Lista de itens da barra em horizontal */
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menubar li {
+    flex: 1; /* Itens com largura igual */
+}
+
+.menubar a { /* Links da barra */
+    display: block;
+    padding: 14px 16px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+
+.menubar a:hover { /* Efeito ao passar o mouse */
+    background-color: #111;
+}
