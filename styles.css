@@ -9,10 +9,10 @@
 body {
     background-color: #f4f4f4;
     height: 1200px;
-/*  padding-top: 50px; /* Espaço para a barra fixa */
+    padding-top: 50px;
 }
 
-.menubar { /* Barra de navegação */
+ header { /* Barra de navegação */
     display: flex;
     background-color: #333;
     overflow: hidden;
@@ -23,18 +23,18 @@ body {
     padding-left: 0;
 }
 
-.menubar ul { /* Lista de itens da barra em horizontal */
+header ul { /* Lista de itens da barra em horizontal */
     list-style-type: none;
     margin: 0;
     padding: 0;
     display: flex;
 }
 
-.menubar li {
+header li {
     flex: 1; /* Itens com largura igual */
 }
 
-.menubar a { /* Links da barra */
+header a { /* Links da barra */
     display: block;
     padding: 14px 16px;
     text-align: center;
@@ -42,6 +42,6 @@ body {
     color: white;
 }
 
-.menubar a:hover { /* Efeito ao passar o mouse */
+header { /* Efeito ao passar o mouse */
     background-color: #111;
 }
